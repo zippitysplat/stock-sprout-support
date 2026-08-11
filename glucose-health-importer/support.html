@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Glucose Health Importer Support</title>
+  <style>
+    :root { color-scheme: light dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.55; }
+    body { margin: 0; background: #f4f5f8; color: #172033; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+    article { background: #fff; border: 1px solid #dde1e8; border-radius: 8px; padding: 32px; }
+    h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: 0; }
+    h2 { margin-top: 28px; font-size: 1.15rem; letter-spacing: 0; }
+    li { margin: 8px 0; }
+    a { color: #2459c4; }
+    footer { margin-top: 28px; }
+    @media (prefers-color-scheme: dark) { body { background: #10131a; color: #edf0f6; } article { background: #171b24; border-color: #343b48; } a { color: #85a9ff; } }
+    @media (max-width: 560px) { main { padding: 20px 12px 40px; } article { padding: 22px 18px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Glucose Health Importer Support</h1>
+      <p>This app imports glucose readings from compatible CSV exports into Apple Health on your iPhone.</p>
+
+      <h2>Before importing</h2>
+      <ul>
+        <li>Export the glucose CSV from the original source app.</li>
+        <li>Check the timezone shown in the preview. A wrong timezone shifts every reading.</li>
+        <li>Review the date range, count, and sample readings before tapping Import.</li>
+      </ul>
+
+      <h2>Health permission</h2>
+      <p>Allow Glucose Health Importer to read and write Blood Glucose when iOS asks. Apple does not always reveal a definitive read-permission status, so the app also reports query and save errors.</p>
+
+      <h2>Duplicate readings</h2>
+      <p>The app checks duplicates inside the CSV, against Apple Health, and against private one-way hashes of readings successfully imported on this iPhone. It never deletes or modifies existing Health data.</p>
+
+      <h2>Verify imported data</h2>
+      <p>Open Health &gt; Browse &gt; Blood Glucose &gt; Show All Data. You can inspect or delete individual imported readings there.</p>
+
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:stocksproutmarket@icloud.com">stocksproutmarket@icloud.com</a></p>
+
+      <footer>
+        <p><a href="privacy.html">Privacy Policy</a> &middot; <a href="index.html">App Information</a></p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
